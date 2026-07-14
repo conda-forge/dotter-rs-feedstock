@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.4"
+  version: "0.13.5"
 
 package:
   name: dotter-rs
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/SuperCuber/dotter/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 46135bcae1940cb22284308bd2cf75d78bb06a748136d835f29db978521fd45a
+  sha256: 4ce8550c53db13ddebd683828ee954bf71caed010b3337b291bc5a536aeddc18
 
 build:
   number: 0
